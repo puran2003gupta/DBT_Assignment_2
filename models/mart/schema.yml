@@ -1,0 +1,17 @@
+version: 2
+# models:
+#   - name: fct_ipl_matches
+#     columns:
+#       - name: match_id
+#     test:
+#       - not_null
+#       - unique
+models: 
+  - name: fct_ipl_matches
+    columns:
+      - name: match_id_5digit
+        tests:
+         - five_digit_id
+
+
+

@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: staging_ipl
+    database: DBT_A2_DB
+    schema: DBT_A2_SC
+    tables:
+      - name: MY_TABLE
